@@ -1,0 +1,1 @@
+import {removeSession} from "../../../lib/jsonDb"; export default async function handler(req,res){const h=req.headers.authorization||"",t=h.startsWith("Bearer ")?h.slice(7):"";if(t)await removeSession(t);return res.json({success:true})}
