@@ -1,0 +1,1 @@
+import {getSessionUser} from "../../../lib/jsonDb"; export default async function handler(req,res){const h=req.headers.authorization||"",t=h.startsWith("Bearer ")?h.slice(7):"";const u=await getSessionUser(t);if(!u)return res.status(401).json({message:"Unauthorized"});return res.json({success:true,user:u})}

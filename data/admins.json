@@ -1,0 +1,10 @@
+[
+  {
+    "id": "a3314aac-489b-4e2d-9050-0b4b5e0cd030",
+    "name": "Vinay Kumar",
+    "email": "vinayfrontenddev@gmail.com",
+    "passwordHash": "6beb0c398aec5e92e6ab2f3840f1e55a:2f992e206fe3d0ccae80b5c7114e67904627f0966d7cbf566d6ea238db5a05e695eab86554c43a2d3e4755552259d472ff4112ef6bd1cc6adf645b1b2e046e8c",
+    "role": "admin",
+    "createdAt": "2026-08-21T12:19:20.608Z"
+  }
+]
